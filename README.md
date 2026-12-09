@@ -61,7 +61,7 @@ git init
 git add .
 git commit -m "Initial SentinelX SOC platform"
 git branch -M main
-git remote add origin https://github.com/Burhan shariff/SentinelX-SOC.git
+git remote add origin https://github.com/Burhanshariff/SentinelX-SOC.git
 git push -u origin main
 
 Do not commit credentials, .env, database files or sensitive real logs.
